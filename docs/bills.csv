@@ -1,0 +1,21 @@
+Payment date,Vendor,Invoice number,Amount,Check number,Status
+2026-09-01,Harbor Point Properties,RENT,"4,200.00",2201,Cleared
+2026-09-04,Lakeside Electric Supply,10482,"1,846.20",2204,Cleared
+2026-09-08,Brightline Cleaning Co.,INV-0317,620.00,2207,Cleared
+2026-09-11,Summit Paper & Packaging,88014,"2,390.75",2210,Cleared
+2026-09-18,"Delgado Plumbing, LLC",DP-5521,985.00,2214,Cleared
+2026-09-22,Northgate Fleet Service,7730,"1,412.36",2216,Cleared
+2026-09-25,Lakeside Electric Supply,10483,312.40,2219,Cleared
+2026-10-01,Harbor Point Properties,RENT,"4,200.00",2223,Cleared
+2026-10-06,Lakeside Electric Supply,10842,"1,846.20",2226,Cleared
+2026-10-09,Brightline Cleaning Co.,INV-0344,620.00,2229,Cleared
+2026-10-14,Summit Paper & Packaging,88014,"2,390.75",2233,Cleared
+2026-10-16,Delgado Plumbing & Heating,DP5521,985.00,2236,Cleared
+2026-10-20,Coastal Office Supply,45119,268.90,2238,Cleared
+2026-10-23,Northgate Fleet Service,7730,"1,412.36",2241,Cleared
+2026-10-27,Northgate Fleet Service,CREDIT,"-1,412.36",,Cleared
+2026-11-02,Harbor Point Properties,RENT,"4,200.00",2247,Cleared
+2026-11-05,Coastal Office Supply,45188,268.90,2250,Void
+2026-11-06,Coastal Office Supply,45188,268.90,2251,Cleared
+2026-11-12,Ridgeway Security,,540.00,2254,Cleared
+2026-11-16,Ridgeway Security,A-2207,540.00,2257,Cleared

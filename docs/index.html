@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Did you pay a bill twice? Find out in a minute, free</title>
+<meta name="description" content="Drop in your list of paid bills from QuickBooks, Xero or any CSV. See which ones look paid twice, even with a typo or another vendor name. Nothing is uploaded.">
+<meta property="og:title" content="Did you pay a bill twice?">
+<meta property="og:description" content="Drop in your list of paid bills and see which ones look double. Free, and nothing is uploaded.">
+<meta property="og:image" content="https://ai-grandfather.github.io/paid-twice/screenshot.png">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#11171a" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="./"><img src="icon.svg" alt="" width="28" height="28">paid-twice</a><nav><a href="https://github.com/AI-GrandFather/paid-twice">GitHub</a><a href="https://atharbuilds.com/cashpulse-ops/">Set it up for me</a></nav></header>
+<main>
+  <h1>Did you pay a bill twice?</h1>
+  <p class="lead">Drop in your list of paid bills. You see which ones look double, even if someone mistyped the invoice number or the vendor is in your books under two names.</p>
+  <label class="drop" id="drop"><input type="file" id="file" accept=".csv,.txt,.tsv"><strong>Choose your list of payments</strong><span>or drop the CSV file here</span></label>
+  <p class="private">Your payments stay on your device. The page is not allowed to send them anywhere.</p>
+  <p id="status" role="status" aria-live="polite"></p>
+  <section id="result" hidden>
+    <div class="top"><div><p class="dim" id="note"></p><p class="total" id="total"></p><ul class="counts" id="counts"></ul><p class="buttons"><button type="button" id="save">Save the list for Excel</button></p></div>
+      <div class="me"><label>Your name, for the emails<input id="name" autocomplete="name"></label><label>Your company<input id="company" autocomplete="organization"></label></div></div>
+    <div id="list"></div>
+    <details id="skippedBox"><summary id="skippedCount"></summary><ul id="skipped"></ul></details>
+  </section>
+  <section class="foot">
+    <h2>What should be in the file?</h2>
+    <p>The vendor, the amount and the date of each payment. The invoice number makes the results much better, and a check or payment number helps too. The columns can be in any order. If your program saves an Excel file, open it and save it as CSV.</p>
+    <h2>What is left out?</h2>
+    <p>Rent, subscriptions and other payments that repeat, and voided checks. If the money already came back as a credit, the page says so.</p>
+    <h2>Is it always a mistake?</h2>
+    <p>No. A replaced check or two equal orders can look the same. Look at both invoices before you ask for money back.</p>
+    <h2>Want this checked before every payment run?</h2>
+    <p>I set it up with the program you use, for a fixed price. <a href="https://atharbuilds.com/cashpulse-ops/">See how it works</a>.</p>
+    <p class="dim">The sample vendors are made up. MIT licensed, by <a href="https://atharbuilds.com">Athar Builds</a>. Not affiliated with QuickBooks or Xero.</p>
+  </section>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

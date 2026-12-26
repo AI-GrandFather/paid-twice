@@ -1,0 +1,17 @@
+{
+  "name": "paid-twice",
+  "version": "0.1.0",
+  "description": "Find the bills you paid twice. Drop in your list of payments and see which ones look double, even with a typo or a different vendor name. Nothing is uploaded.",
+  "type": "module",
+  "bin": { "paid-twice": "bin/paid-twice.js" },
+  "exports": { ".": "./src/core.js" },
+  "files": ["bin", "src", "examples"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test", "build": "mkdir -p docs/lib && cp src/core.js docs/lib/ && cp examples/bills.csv docs/" },
+  "keywords": ["accounts-payable", "duplicate-payments", "duplicate-invoices", "invoice", "bills", "quickbooks", "xero", "bookkeeping", "small-business", "audit"],
+  "author": "Mian Muhammad Athar <athar@atharbuilds.com> (https://atharbuilds.com)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/AI-GrandFather/paid-twice.git" },
+  "homepage": "https://ai-grandfather.github.io/paid-twice/",
+  "bugs": "https://github.com/AI-GrandFather/paid-twice/issues"
+}
